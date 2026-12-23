@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>أمانة — عقود عمل مرن على ستيلر</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="brand">
+        <span class="mark">أ</span>
+        <div>
+          <h1>أمانة</h1>
+          <p class="tag">عقود عمل مرن، تُدفع بالمليميز</p>
+        </div>
+      </div>
+      <div class="net">
+        <span id="net-badge" class="badge">شبكة الاختبار</span>
+        <button id="connect" class="btn ghost">اربط المحفظة</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="card intro">
+        <h2>المال محجوز، والتسليم واضح</h2>
+        <p>
+          صاحب العمل يحجز ميزانية المشروع مرة واحدة، ويُقسمها إلى مراحل. عند تسليم كل
+          مرحلة يطلب المستقل صرفه، فيدفعها صاحب العمل. وإن غاب صاحب العمل بعد الطلب،
+          يستطيع المستقل استلام المرحلة بعد يوم واحد.
+        </p>
+      </section>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab active" data-tab="list">عقودي</button>
+        <button class="tab" data-tab="new">عقد جديد</button>
+        <button class="tab" data-tab="split">تقسيم دفعة</button>
+      </nav>
+
+      <section id="panel-list" class="panel">
+        <div class="row between">
+          <h2>العقود على الشبكة</h2>
+          <button id="refresh" class="btn ghost small">حدّث</button>
+        </div>
+        <p id="list-hint" class="hint">
+          تُقرأ العقود مباشرة من العقد على شبكة الاختبار. لا حاجة لمحفظة للعرض.
+        </p>
+        <div id="escrows" class="grid"></div>
+      </section>
+
+      <section id="panel-new" class="panel hidden">
+        <h2>عقد جديد</h2>
+        <p class="hint">أنشئ عقداً ثم املأ الميزانية. لا يُحوّل أي مبلغ قبل خطوة التمويل.</p>
+        <form id="form-new" class="form">
+          <label>عنوان المستقل
+            <input id="f-freelancer" placeholder="G..." required />
+          </label>
+          <label>العملة
+            <input id="f-token" placeholder="عنوان عقد العملة" required />
+          </label>
+          <label>المراحل (مبلغ لكل مرحلة، بأصغر وحدة)
+            <input id="f-amounts" placeholder="10000000, 20000000" required />
+          </label>
+          <button class="btn" type="submit">أنشئ العقد</button>
+        </form>
+        <p id="new-msg" class="msg"></p>
+      </section>
+
+      <section id="panel-split" class="panel hidden">
+        <h2>تقسيم دفعة</h2>
+        <p class="hint">دفعة واحدة توزّع على عدة أشخاص بمبالغ محددة، لعمولة مشتركة.</p>
+        <form id="form-split" class="form">
+          <label>العملة
+            <input id="s-token" placeholder="عنوان عقد العملة" required />
+          </label>
+          <label>المستفيدون (عنوان: مبلغ، سطر لكل واحد)
+            <textarea id="s-payees" rows="3" placeholder="G...: 3000000&#10;G...: 1000000" required></textarea>
+          </label>
+          <button class="btn" type="submit">وزّع</button>
+        </form>
+        <p id="split-msg" class="msg"></p>
+      </section>
+
+      <section id="panel-escrow" class="panel hidden">
+        <button id="back" class="btn ghost small">رجوع</button>
+        <h2 id="e-title">عقد</h2>
+        <div id="e-meta" class="meta"></div>
+        <div id="e-milestones" class="milestones"></div>
+        <p id="e-msg" class="msg"></p>
+      </section>
+    </main>
+
+    <footer>
+      <span id="contract-line"></span>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
