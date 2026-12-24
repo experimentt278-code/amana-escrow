@@ -17,6 +17,8 @@ freelancer can claim that milestone once a grace period passes.
 The design answers one unfairness in freelance escrow: the client holds the
 money while work is unclaimed, but cannot hold a finished milestone hostage.
 
+Three cuts of the same 48-second walkthrough ship with this repo: `amana-demo.mp4` with English narration, `amana-demo-ar.mp4` with Egyptian Arabic narration, and `amana-demo-silent.mp4` with no audio. The picture is identical in all three. The Arabic cut is a product asset rather than a second entry video: the interface is Arabic-first and the pitch to Arab clients is made in Arabic.
+
 ## What it does
 
 - **Create** an escrow with a client, a freelancer, a token and one amount per
