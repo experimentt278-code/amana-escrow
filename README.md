@@ -131,7 +131,7 @@ out-of-range milestone, empty and non-positive splits).
 
 ## Interface
 
-`/workspace/stellar-orbit/ui` is the Arabic-first interface (RTL, Vite, the
+`ui/` is the Arabic-first interface (RTL, Vite, the
 Stellar JS SDK, Freighter for signing). It has three screens: the escrow list,
 a new-escrow form and a split-payment form. Amounts carry the unit the token
 itself reports: the app asks the asset contract for its symbol and decimals, so
@@ -156,3 +156,6 @@ The wallet handshake itself is untested: the extension was not available in the
 headless browser used for the screenshots. What is tested is everything up to
 the signature and everything after it, since both paths share `invoke()` in
 `src/chain.js` and differ only in the signer.
+
+Run the interface with `cd ui && npm install && npm run dev`; `ui/README.md` has the details.
+
